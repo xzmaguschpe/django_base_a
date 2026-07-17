@@ -2,8 +2,14 @@
 
 {% block content %}
 
-<h1>Moin</h1>
 
 
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="name" placeholder="Enter your name">
+    <button type="submit">Submit</button>
+</form>
 
+
+<p>{{ result }} </p>
 {% endblock %}
