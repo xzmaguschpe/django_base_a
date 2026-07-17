@@ -1,6 +1,7 @@
 from django.shortcuts import render
 from django.http import HttpResponse
-from .forms import NameForm
+from .forms import InfoForm
+from . models import Info
 
 def moin(request):
     return HttpResponse('Moin')
@@ -16,15 +17,38 @@ def io(request):
 
     if request.method == 'POST':
 
-        form = NameForm(request.POST)
+        form = InfoForm(request.POST)
 
         if form.is_valid():
             name = form.cleaned_data['name']
             result = f'Moin {name}'
     else:
-        form = NameForm()
+        form = InfoForm()
 
 
     return render(request, 'xzapp/io.html', {'form':form, 'result' : result } )
 
-# Create your views here.
+
+def iso(request):
+    result=''
+    
+    if request.method == "POST":
+
+        form = InfoForm(request.POST)
+
+        if form.is_valid():
+            info = form.cleaned_data['name']
+            Info.objects.create(
+                text=info
+            )
+
+        result = Info.objects.last()
+   
+    else:
+        form = InfoForm()
+
+
+    return render(request, 'xzapp/io.html', {'form':form, 'result' : result } )
+
+
+

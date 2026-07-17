@@ -1,7 +1,7 @@
 from django import forms
 
-class NameForm(forms.Form):
+class InfoForm(forms.Form):
     name = forms.CharField(
-        label="Name",
+        label="Info",
         max_length=100
     )
