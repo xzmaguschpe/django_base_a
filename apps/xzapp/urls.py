@@ -6,6 +6,7 @@ urlpatterns = [
     path("1", views.p1),
     path("2", views.p2),
     path("io", views.io),
-    path("", views.iso),
+    path("", views.isou),
+    path("u", views.isou),
     
     ]
