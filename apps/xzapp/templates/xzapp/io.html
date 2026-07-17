@@ -6,10 +6,19 @@
 
 <form method="POST">
     {% csrf_token %}
-    <input type="text" name="name" placeholder="Enter your name">
+
+    {{ form.as_p }}
     <button type="submit">Submit</button>
+
 </form>
 
 
-<p>{{ result }} </p>
+
+{% if result %}
+    <p>{{ result }} </p>
+{% endif %}
+
+
+
+
 {% endblock %}

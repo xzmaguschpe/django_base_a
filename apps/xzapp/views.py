@@ -1,5 +1,6 @@
 from django.shortcuts import render
 from django.http import HttpResponse
+from .forms import NameForm
 
 def moin(request):
     return HttpResponse('Moin')
@@ -14,9 +15,16 @@ def io(request):
     result = ''
 
     if request.method == 'POST':
-        name = request.POST.get('name')
-        result = f'Moin {name}'
 
-    return render(request, 'xzapp/io.html', {'result': result})
+        form = NameForm(request.POST)
+
+        if form.is_valid():
+            name = form.cleaned_data['name']
+            result = f'Moin {name}'
+    else:
+        form = NameForm()
+
+
+    return render(request, 'xzapp/io.html', {'form':form, 'result' : result } )
 
 # Create your views here.
