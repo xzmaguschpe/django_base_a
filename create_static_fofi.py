@@ -1,6 +1,15 @@
 from pathlib import Path
 import sys
 
+
+# weiterntwickl
+#argparse
+#templates
+#vorlagen
+#Django-Management-Command
+
+
+
 # File in Projektverzeichnis 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -33,17 +42,14 @@ def create_files(*files):
 
 create_dirs(
 
-    BASE_DIR / "templates" / "includes" / 
+ 
     BASE_DIR / "static" / "css",
     BASE_DIR / "static" / "js",
     BASE_DIR / "static" / "images",
 )
 
 create_files(
-    BASE_DIR / "templates" / "includes" / "bootstrap.html",
-    BASE_DIR / "templates" / "includes" / "navbar.html",
-    BASE_DIR / "templates" / "includes" / "footer.html",
-    BASE_DIR / "templates" / "includes" / "sidebar.html",
+
     BASE_DIR / "static" / "css" / "style.css",
     BASE_DIR / "static" / "js" / "main.js",
 )
