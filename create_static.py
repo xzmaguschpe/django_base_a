@@ -58,12 +58,12 @@ create_files(
 # -------------------------
 
 create_dirs(
-    BASE_DIR / APP / "static" / APP / "css",
-    BASE_DIR / APP / "static" / APP / "js",
-    BASE_DIR / APP / "static" / APP / "images",
+    APP_DIR / "static" / APP / "css",
+    APP_DIR / "static" / APP / "js",
+    APP_DIR / "static" / APP / "images",
 )
 
 create_files(
-    BASE_DIR / APP / "static" / APP / "css" / f"{APP}.css",
-    BASE_DIR / APP / "static" / APP / "js" / f"{APP}.js",
+    APP_DIR / "static" / APP /  "css" / f"{APP}.css",
+    APP_DIR / "static" / APP / "js" / f"{APP}.js",
 )
