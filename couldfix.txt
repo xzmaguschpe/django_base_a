@@ -1,5 +1,10 @@
 load static global funzt nit richtig
 css logo
-load static ap
+
+load static app
 z base template app integrier
 signup - direct login - redirect home oder so
+
+
+
+----

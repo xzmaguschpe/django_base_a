@@ -8,5 +8,8 @@ urlpatterns = [
     path("io", views.io),
     path("", views.isou),
     path("u", views.isou),
+    path("i", views.info_create, name='info_create'),
+    path("s", views.get_infos, name='show_infos'),
+    
     
     ]

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Infos{% endblock %}
+
+{% block content %}
+
+{% for info in infos %}
+
+    <p>{{ info}}</p>
+
+{% endfor %}
+
+<p>last {{ lastinfo}}</p>
+
+{% endblock %}
